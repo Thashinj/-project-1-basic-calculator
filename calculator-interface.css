@@ -1,0 +1,120 @@
+/* @font-face helps in importing custom fonts (.ttf) */
+@font-face {
+    font-family: 'SoftwareTester';
+    src: url(SoftwareTester7-rARp.ttf);
+}
+@font-face {
+    font-family: 'Digital7';
+    src: url(Digital7-rg1mL.ttf);
+}
+
+/* Adding background, display types and justifying content */
+body {
+    margin: auto;
+    padding: 10px;
+    width: 35%;
+    display: flex;
+    background-image: url('calbackground.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    justify-content: center;
+}
+
+/* Aligns calculator to center */
+#cal {
+    text-align: center;
+}
+
+/* Changes fontsize and text aligns it to center */
+h1 {
+    text-align: center;
+    font-family: 'SoftwareTester';
+    font-size: 45px;
+}
+
+/* Calculator body and display body */
+#body1 ,#body2 ,#solve {
+    border-radius: 60px;
+    background-color: #f0f8f9;
+    border: 2px solid black;
+    padding: 20px;
+    width: 425px; 
+    height: 550px; 
+}
+
+/* Smaller inner body of the calculator */
+#body2 {
+    border-radius: 45px;
+    width: 380px; 
+    height: 510px; 
+}
+
+/* Display body of the calculator with the font-family 'Digital7' */
+#solve {
+    border-radius: 20px;
+    background-color: #c6d1d2;
+    width: 335px;
+    height: 45px;
+    font-size: 70px;
+    font-family: 'Digital7';
+}
+
+/* Table of buttons with display grid and grid-template-columns */
+table ,tr {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+    padding: 5px 1px 7px 1px;
+}
+
+/* All the numbers, operators, '=' button with border radius and display inline-block */
+.button ,.button1 ,.button2 ,.button3 ,.button4 ,.button5 {
+    background-color: #f5c1ff;
+    border: 1px solid black;
+    text-align: center;
+    border-radius: 50%;
+    width: 65px;
+    height: 65px;
+    cursor: pointer;
+    display: inline-block;
+    font-size: 35px;
+    font-family: 'SoftwareTester';
+    box-shadow: 5px 5px #0f242c; 
+}
+
+/* Adds a hover effect with ease transition to the buttons */
+.button:hover ,.button1:hover ,.button2:hover ,.button3:hover ,.button4:hover ,.button5:hover {
+    background-color: white;
+    transition: 0.3s ease;
+}
+
+/* Changes the border-radius and color of top rows of buttons (CE, AC, M+, M-, MR, MC) */
+.button ,.button1 {
+    background-color: #ffe6c7;
+    border-radius: 45px;
+    width: 60px;
+    height: 40px;
+    font-size: 25px;
+}
+
+/* Changes color of the second row of buttons (Memory functions) */
+.button1 {
+    background-color: #ffbfd2;
+}
+
+/* Changes colors of last 2 row of buttons */
+.button4 ,.button5 {
+    background-color: #c694ff;
+}
+
+/* Adds a hover effect to the calculator buttons with a transform scale and durations */
+.button:hover ,.button1:hover ,.button2:hover ,.button3:hover ,.button4:hover ,.button5:hover {
+    transform: scale(10px);
+    transition-duration: 50ms;
+}
+
+/* Adds a 2d transformation to the button when it is active */
+.button:active ,.button1:active ,.button2:active ,.button3:active ,.button4:active ,.button5:active {
+    box-shadow: 5px 5px #e3f8ff;
+    transform: translate(4px);
+}

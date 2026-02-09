@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <!-- To add a reponsive design so the project is compatible in web and phone interfaces -->
+        <meta charset = "utf-8">
+        <meta name = "viewport" content = "width = device-width, initial-scale = 1">
+
+        <title> Project 1 - Basic Calculator </title>
+
+        <!-- Link tag links the HTML file to the CSS file for the stylesheet elements to appear on the site -->
+        <link rel = "stylesheet" href = "calculator-interface.css">
+    </head>
+    <body>
+
+    <!-- Div cal container groups the entire calculator base -->
+    <div id = "cal">
+      <h1> Basic Calculator </h1>
+      
+        <div id = "body1"> <!-- div body1 the outer body of calculator -->
+            <div id = "body2"> <!-- div body2 the inner body of calculator -->
+
+                <input type = "text" id = "solve" readonly> <!-- Input text for displaying math equations and answers -->
+
+                <!-- Table of buttons in a proper row and grid format -->
+                <table>
+                    <tr>
+                        <td><input type = "button" class = "button" value = "AC" onclick = "clearAll()"></td> <!-- AC button resets calculator onclick -->
+                        <td><input type = "button" class = "button" value = "CE" onclick = "clearDisplay()"></td> <!-- CE button clears value in display body onclick -->
+                    </tr>
+
+                    <tr>
+                        <td><input type = "button" class = "button1" value = "M+" onclick = "memoryPlus()"></td> <!-- Adds result to the memory onclick -->
+                        <td><input type = "button" class = "button1" value = "M-" onclick = "memoryMinus()"></td> <!-- Subtracts memory in the calculator onclick -->
+                        <td><input type = "button" class = "button1" value = "MR" onclick = "memoryRecall()"></td> <!-- Displays memory value onclick -->
+                        <td><input type = "button" class = "button1" value = "MC" onclick = "memoryClear()"></td> <!-- Clears memory value to 0 onclick -->
+                    </tr>
+                   
+                    <tr>
+                        <td><input type = "button" class = "button2" value = "7" onclick = "num('7')"></td> <!-- Displays 7 -->
+                        <td><input type = "button" class = "button2" value = "8" onclick = "num('8')"></td> <!-- Displays 8 -->
+                        <td><input type = "button" class = "button2" value = "9" onclick = "num('9')"></td> <!-- Displays 9 -->
+                        <td><input type = "button" class = "button2" value = "÷" onclick = "operatorType('/')"></td> <!-- Displays / -->
+                        <td><input type = "button" class = "button2" value = "<-" onclick = "backSpace()"></td> <!-- Deletes the numbers displayed one by one -->
+                    </tr>
+
+                    <tr>
+                        <td><input type = "button" class = "button3" value = "4" onclick = "num('4')"></td> <!-- Displays 4 -->
+                        <td><input type = "button" class = "button3" value = "5" onclick = "num('5')"></td> <!-- Displays 5 -->
+                        <td><input type = "button" class = "button3" value = "6" onclick = "num('6')"></td> <!-- Displays 6 -->
+                        <td><input type = "button" class = "button3" value = "×" onclick = "operatorType('*')"></td> <!-- Displays * -->
+                        <td><input type = "button" class = "button3" value = "√" onclick = "squareRoot()"></td> <!-- Displays square root of the number onclick -->
+                    </tr>
+
+                    <tr>
+                        <td><input type = "button" class = "button4" value = "1" onclick = "num('1')"></td> <!-- Displays 1 -->
+                        <td><input type = "button" class = "button4" value = "2" onclick = "num('2')"></td> <!-- Displays 2 -->
+                        <td><input type = "button" class = "button4" value = "3" onclick = "num('3')"></td> <!-- Displays 3 -->
+                        <td><input type = "button" class = "button4" value = "-" onclick = "operatorType('-')"></td> <!-- Displays - -->
+                        <td><input type = "button" class = "button4" value = "x²" onclick = "squaredNumber()"></td> <!-- Displays square of the number onclick -->
+                    </tr>
+
+                    <tr>
+                        <td><input type = "button" class = "button5" value = "0" onclick = "num('0')"></td> <!-- Displays 0 -->
+                        <td><input type = "button" class = "button5" value = "00" onclick = "num('00')"></td> <!-- Displays 00 -->
+                        <td><input type = "button" class = "button5" value = "." onclick = "num('.')"></td> <!-- Displays . -->
+                        <td><input type = "button" class = "button5" value = "+" onclick = "operatorType('+')"></td> <!-- Displays + -->
+                        <td><input type = "button" class = "button5" value = "=" onclick = "calculate()"></td> <!-- Displays the result of the math equation onclick  -->
+                    </tr>
+
+                </table>
+                
+            </div>
+        </div>
+    </div>
+
+        <script src = "https://cdnjs.cloudflare.com/ajax/libs/mathjs/14.8.1/math.min.js"></script> <!-- Imports the math js library for the working of the calculator(follows BODMAS rules) -->
+        <script src = "calculator-working.js"></script> <!-- Links the js file with the HTML file for the respective functions to work -->
+
+    </body>
+</html>
