@@ -29,8 +29,7 @@ function operatorType(op) {
     document.getElementById('solve').value = display; /* The 'solve' id will get 'op' and display it in solve body */
 }
 
-/* When the math equation is displayed and the user clicks on the '=' button with this function implemented,
- the answer will be displayed */
+/* When the math equation is displayed and the user clicks on the '=' button with this function implemented, the answer will be displayed */
 function calculate() {
     try { /* Using try catch for error handling */
         if (display === '' ) {
@@ -43,8 +42,7 @@ function calculate() {
             throw new Error("Cannot end with operator"); /* Error if ends with operator */
         }
 
-        result = math.evaluate(display); /* The math.evaluate function will solve all the equations and 
-                                          display the accurate result(solve BODMAS expressions as well) */
+        result = math.evaluate(display); /* The math.evaluate function will solve all the equations and display the accurate result(solve BODMAS expressions as well) */
 
         if (!isFinite(result)) {
             throw new Error("Error"); /* If result is false */
@@ -97,7 +95,7 @@ function squaredNumber() {
             throw "Not a number";
         }
 
-        display = display ** 2; /* '**' operator find the power of a number (here it find the square of the number) */
+        display = display ** 2; /* '**' operator find the power of a number (here it finds the square of the number) */
         document.getElementById('solve').value = display;
         Calculated = true;
     }
@@ -108,15 +106,13 @@ function squaredNumber() {
     }
 }
 
-/* Stores the resultant value in memory and the value gets added consecutively when the user 
-clicks the 'M+' button multiple times after solving a equation */
+/* Stores the resultant value in memory and the value gets added consecutively when the user clicks the 'M+' button after solving a equation everytime */
 function memoryPlus() {
     result = document.getElementById('solve').value;
     memory += parseFloat(result); /* 'result' var is added to memory */
 }
 
-/* Removes the value consecutively from memory when the user 
-clicks the 'M-' button multiple times */
+/* Removes the value consecutively from memory when the user clicks the 'M-' button multiple times */
 function memoryMinus() {
     result = document.getElementById('solve').value;
     memory -= parseFloat(result); /* 'result' var is substracted from memory */
@@ -136,7 +132,7 @@ function memoryClear() {
     display = '';
 }
 
-/* Deletes the number that was added in the first position in the display box*/
+/* Deletes the number that was added in the last position in the display box*/
 function backSpace() {
     document.getElementById('solve').value = document.getElementById('solve').value.slice(0, -1); /* slice(0,-1) removes the number in the last position */
     display = document.getElementById('solve').value; 
