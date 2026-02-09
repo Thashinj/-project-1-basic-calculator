@@ -6,7 +6,9 @@ square roots, squares, memory functions and a backspace button.
 
 # Languages used
 HTML - Structure
+
 CSS - Styling Interface
+
 JavaScript - Functionality
 
 # Features and How to Use
